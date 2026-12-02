@@ -1,0 +1,76 @@
+{
+  "filters": {
+    "maxAgeHours": 72,
+    "locations": ["Noida", "Gurgaon", "Gurugram", "Delhi", "New Delhi", "Ghaziabad", "Faridabad", "NCR", "Remote", "Work from Home", "WFH", "Worldwide", "Anywhere"],
+    "keywords": ["MERN", "React", "Node", "Node.js", "Full Stack", "Fullstack", "Full-Stack", "JavaScript", "TypeScript", "Next.js", "MongoDB", "Express", "Frontend", "Front End", "Software Developer", "Software Engineer", "Web Developer", "Fresher"],
+    "excludeKeywords": ["senior", "lead", "principal", "architect", "manager", "10+ years", "8+ years", "7+ years", "6+ years", "5+ years"],
+    "maxExperienceYears": 3,
+    "minMatchScore": 60
+  },
+  "cron": {
+    "collect":      "0 */3 * * *",
+    "tailor":       "*/30 * * * *",
+    "emailCheck":   "*/5 * * * *",
+    "digestMorning": "0 8 * * 1-5",
+    "digestEvening": "0 18 * * 1-5",
+    "dailyReport":   "30 20 * * *"
+  },
+  "email": {
+    "sendWindowStart": 9,
+    "sendWindowEnd": 19,
+    "minGapMinutes": 3,
+    "maxGapMinutes": 10,
+    "dailyLimit": 15,
+    "followUpAfterDays": 4,
+    "allowedWeekdays": [1, 2, 3, 4, 5]
+  },
+  "sources": {
+    "adzuna": {
+      "enabled": true,
+      "country": "in",
+      "resultsPerPage": 50,
+      "whereLocations": ["Delhi", "Noida", "Gurgaon", "India"],
+      "searchTerms": [
+        "MERN stack",
+        "React developer",
+        "Node.js developer",
+        "Full stack developer",
+        "Software developer fresher"
+      ]
+    },
+    "remotive": {
+      "enabled": true,
+      "category": "software-dev",
+      "limit": 50
+    },
+    "rss": {
+      "enabled": false,
+      "feeds": [
+        {
+          "name": "TimesJobs MERN",
+          "url": "https://www.timesjobs.com/candidate/recommended-jobs.html?txtKeywords=MERN+Stack&cboWorkExp1=0&cboWorkExp2=2&rssFeed=1"
+        },
+        {
+          "name": "TimesJobs React",
+          "url": "https://www.timesjobs.com/candidate/recommended-jobs.html?txtKeywords=React+Developer&cboWorkExp1=0&cboWorkExp2=2&rssFeed=1"
+        },
+        {
+          "name": "TimesJobs Node",
+          "url": "https://www.timesjobs.com/candidate/recommended-jobs.html?txtKeywords=Node.js+Developer&cboWorkExp1=0&cboWorkExp2=2&rssFeed=1"
+        }
+      ]
+    },
+    "gmailAlerts": {
+      "enabled": true,
+      "fromAddresses": [
+        "jobalerts-noreply@linkedin.com",
+        "jobs-noreply@linkedin.com",
+        "alert@indeed.com",
+        "noreply@indeed.com",
+        "naukri@naukri.com",
+        "no-reply@naukri.com"
+      ],
+      "lookbackHours": 4
+    }
+  }
+}

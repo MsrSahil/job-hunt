@@ -1,0 +1,109 @@
+{
+  "_instructions": "This file is the SINGLE SOURCE OF TRUTH for all Claude prompts. Never invent facts not present here.",
+  "name": "Mohd Swahil Rahmani",
+  "email": "[mohammadswahil021@gmail.com]",
+  "phone": "+91-9532696691",
+  "location": "Noida, Uttar Pradesh, India",
+  "linkedin": "https://linkedin.com/in/your-profile",
+  "github": "https://github.com/your-github",
+  "portfolio": "",
+
+  "summary": "Recent B.Tech CSE graduate with ~1 year of hands-on MERN stack experience, passionate about building scalable web applications. Comfortable owning features end-to-end from React UI through Node/Express APIs to MongoDB.",
+
+  "education": [
+    {
+      "degree": "B.Tech — Computer Science & Engineering",
+      "institution": "Sirt bhopal",
+      "location": "NCR, India",
+      "graduationYear": 2026,
+      "cgpa": "6.41 / 10"
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "MERN Stack Developer",
+      "company": "BodhiWaves Venture Studio",
+      "location": "Bhopal",
+      "type": "Full-time",
+      "startDate": "2025-10",
+      "endDate": "2026-05",
+      "durationMonths": 8,
+      "highlights": [
+        "Built and maintained MERN stack features used by real end-users",
+        "Implemented Socket.IO real-time features",
+        "Integrated JWT-based authentication and role-based access control",
+        "Collaborated with a cross-functional team in an agile environment"
+      ]
+    },
+    {
+      "role": "Web Development Intern",
+      "company": "INTERNSHIP COMPANY NAME",
+      "location": "Bhopal / Remote",
+      "type": "Internship",
+      "startDate": "2025-8",
+      "endDate": "2026-10",
+      "durationMonths": 6,
+      "highlights": [
+        "Developed responsive UI components with React and Tailwind CSS",
+        "Assisted in building REST APIs with Node.js and Express",
+        "Worked with MongoDB for data modelling and queries"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "ChatCoder",
+      "summary": "Real-time collaborative chat application for developers",
+      "tech": ["React", "Node.js", "Express", "Socket.IO", "MongoDB", "JWT"],
+      "highlights": [
+        "Real-time bi-directional messaging via Socket.IO",
+        "JWT authentication with protected rooms",
+        "Syntax-highlighted code sharing"
+      ],
+      "github": "https://github.com/your-github/chatcoder",
+      "live": ""
+    },
+    {
+      "name": "DSA Visualizer",
+      "summary": "Interactive visualizer for common data structures and algorithms",
+      "tech": ["React", "JavaScript", "Tailwind CSS"],
+      "highlights": [
+        "Step-by-step animation of sorting, searching and graph algorithms",
+        "Clean, intuitive UI with speed controls"
+      ],
+      "github": "https://github.com/your-github/dsa-visualizer",
+      "live": ""
+    },
+    {
+      "name": "Pooja Connect",
+      "summary": "Three-role marketplace connecting devotees, pandits and vendors",
+      "tech": ["React", "Node.js", "Express", "MongoDB", "JWT", "Tailwind CSS"],
+      "highlights": [
+        "Three distinct role dashboards (devotee, pandit, vendor)",
+        "Booking, availability management and service listings",
+        "Secure auth with role-based access control"
+      ],
+      "github": "https://github.com/your-github/pooja-connect",
+      "live": ""
+    }
+  ],
+
+  "skills": {
+    "languages": ["JavaScript", "TypeScript (basic)", "HTML5", "CSS3"],
+    "frontend": ["React", "Next.js", "Tailwind CSS", "Redux Toolkit"],
+    "backend": ["Node.js", "Express.js"],
+    "databases": ["MongoDB", "Mongoose"],
+    "tools": ["Git", "GitHub", "Postman", "VS Code", "npm", "REST APIs"],
+    "other": ["Socket.IO", "JWT", "OAuth2"]
+  },
+
+  "targetRoles": ["MERN Stack Developer", "Full Stack Developer", "React Developer", "Node.js Developer", "Frontend Developer", "Backend Developer"],
+  "targetLocations": ["Noida", "Gurgaon", "Delhi", "Ghaziabad", "Faridabad", "Remote"],
+  "experienceYears": 1,
+  "noticePeriod": "Immediately available",
+  "expectedSalary": "Open to discussion based on role and company",
+  "openToRelocation": false,
+  "openToRemote": true
+}

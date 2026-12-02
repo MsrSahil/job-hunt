@@ -1,0 +1,29 @@
+# Secrets — NEVER commit
+.env
+*.env
+*.pem
+*.key
+
+# Resume PDF (keep private)
+resume.pdf
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# Build
+dist/
+client/dist/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
