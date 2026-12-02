@@ -1,9 +1,9 @@
 {
   "filters": {
     "maxAgeHours": 72,
-    "locations": ["Noida", "Gurgaon", "Gurugram", "Delhi", "New Delhi", "Ghaziabad", "Faridabad", "NCR", "Remote", "Work from Home", "WFH", "Worldwide", "Anywhere"],
-    "keywords": ["MERN", "React", "Node", "Node.js", "Full Stack", "Fullstack", "Full-Stack", "JavaScript", "TypeScript", "Next.js", "MongoDB", "Express", "Frontend", "Front End", "Software Developer", "Software Engineer", "Web Developer", "Fresher"],
-    "excludeKeywords": ["senior", "lead", "principal", "architect", "manager", "10+ years", "8+ years", "7+ years", "6+ years", "5+ years"],
+    "locations": ["Noida", "Gurgaon", "Gurugram", "Delhi", "New Delhi", "Ghaziabad", "Faridabad", "NCR", "Bhopal", "Remote", "Work from Home", "WFH", "Worldwide", "Anywhere"],
+    "keywords": ["MERN", "React", "Node", "Node.js", "Full Stack", "Fullstack", "Full-Stack", "JavaScript", "TypeScript", "Next.js", "MongoDB", "Mongoose", "Express", "Frontend", "Front End", "Software Developer", "Software Engineer", "Web Developer", "Tailwind", "Bootstrap", "Socket.IO", "REST API", "Fresher", "Junior"],
+    "excludeKeywords": ["senior", "sr.", "lead", "principal", "architect", "manager", "director", "vice president", "staff", "10+ years", "8+ years", "7+ years", "6+ years", "5+ years", "4+ years"],
     "maxExperienceYears": 3,
     "minMatchScore": 60
   },
@@ -29,13 +29,15 @@
       "enabled": true,
       "country": "in",
       "resultsPerPage": 50,
-      "whereLocations": ["Delhi", "Noida", "Gurgaon", "India"],
+      "whereLocations": ["Delhi", "Noida", "Gurgaon", "Bhopal", "India"],
       "searchTerms": [
         "MERN stack",
         "React developer",
         "Node.js developer",
         "Full stack developer",
-        "Software developer fresher"
+        "Frontend developer",
+        "Software developer fresher",
+        "Junior developer"
       ]
     },
     "remotive": {
