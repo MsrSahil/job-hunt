@@ -1,22 +1,33 @@
 {
-  "_instructions": "This file is the SINGLE SOURCE OF TRUTH for all Claude prompts. Never invent facts not present here.",
+  "_instructions": "This file is the SINGLE SOURCE OF TRUTH for all AI prompts. Never invent facts not present here.",
   "name": "Mohd Swahil Rahmani",
-  "email": "[mohammadswahil021@gmail.com]",
-  "phone": "+91-9532696691",
+  "email": "mohammadswahil021@gmail.com",
+  "phone": "+91 9532696691",
   "location": "Noida, Uttar Pradesh, India",
   "linkedin": "https://linkedin.com/in/your-profile",
   "github": "https://github.com/your-github",
   "portfolio": "",
 
-  "summary": "Recent B.Tech CSE graduate with ~1 year of hands-on MERN stack experience, passionate about building scalable web applications. Comfortable owning features end-to-end from React UI through Node/Express APIs to MongoDB.",
+  "summary": "MERN Stack Developer with 1 year of professional experience building and maintaining production web applications. Skilled in JavaScript, React.js, Node.js, Express.js, and MongoDB, with hands-on experience in REST APIs, JWT authentication, real-time features using Socket.IO, and responsive UI development. Strong foundation in Data Structures & Algorithms and a focus on clean, maintainable code and problem-solving.",
 
   "education": [
     {
-      "degree": "B.Tech — Computer Science & Engineering",
-      "institution": "Sirt bhopal",
-      "location": "NCR, India",
+      "degree": "B.Tech in Computer Science and Engineering",
+      "institution": "Sagar Institute of Research and Technology (SIRT), Bhopal",
+      "location": "Bhopal, India",
+      "startYear": 2022,
       "graduationYear": 2026,
       "cgpa": "6.41 / 10"
+    },
+    {
+      "degree": "Class XII",
+      "institution": "BKD Aldrich Public School",
+      "percentage": "75.2%"
+    },
+    {
+      "degree": "Class X",
+      "institution": "Sacred Heart Centenary Academy",
+      "percentage": "85.2%"
     }
   ],
 
@@ -24,83 +35,96 @@
     {
       "role": "MERN Stack Developer",
       "company": "BodhiWaves Venture Studio",
-      "location": "Bhopal",
+      "location": "India",
       "type": "Full-time",
       "startDate": "2025-10",
       "endDate": "2026-05",
       "durationMonths": 8,
       "highlights": [
-        "Built and maintained MERN stack features used by real end-users",
-        "Implemented Socket.IO real-time features",
-        "Integrated JWT-based authentication and role-based access control",
-        "Collaborated with a cross-functional team in an agile environment"
+        "Developed and maintained the production website bodhiwaves.com, delivering responsive and user-friendly web experiences.",
+        "Built responsive frontend interfaces using React.js, JavaScript, HTML5, and CSS3 across multiple pages and features.",
+        "Created reusable React.js components to improve frontend consistency, code maintainability, and development speed.",
+        "Implemented responsive layouts and optimized UI functionality for consistent experiences across desktop, tablet, and mobile devices.",
+        "Identified and resolved frontend issues, refactored existing code, and optimized components for better usability and maintainability."
       ]
     },
     {
       "role": "Web Development Intern",
-      "company": "INTERNSHIP COMPANY NAME",
-      "location": "Bhopal / Remote",
+      "company": "VIP Digital Hub IT & Software Solutions",
+      "location": "India",
       "type": "Internship",
-      "startDate": "2025-8",
-      "endDate": "2026-10",
-      "durationMonths": 6,
+      "startDate": "2025-08",
+      "endDate": "2025-10",
+      "durationMonths": 3,
       "highlights": [
-        "Developed responsive UI components with React and Tailwind CSS",
-        "Assisted in building REST APIs with Node.js and Express",
-        "Worked with MongoDB for data modelling and queries"
+        "Developed responsive web interfaces using React.js, JavaScript, HTML5, and CSS3 for web applications.",
+        "Created reusable React.js components and implemented responsive layouts to improve consistency and usability.",
+        "Integrated third-party services and dynamic content into application features based on project requirements.",
+        "Assisted with backend development using Node.js and Express.js for application functionality and integration.",
+        "Debugged application issues, refactored existing code, and optimized frontend functionality for better performance and reliability."
       ]
     }
   ],
 
   "projects": [
     {
-      "name": "ChatCoder",
-      "summary": "Real-time collaborative chat application for developers",
-      "tech": ["React", "Node.js", "Express", "Socket.IO", "MongoDB", "JWT"],
-      "highlights": [
-        "Real-time bi-directional messaging via Socket.IO",
-        "JWT authentication with protected rooms",
-        "Syntax-highlighted code sharing"
-      ],
-      "github": "https://github.com/your-github/chatcoder",
-      "live": ""
-    },
-    {
       "name": "DSA Visualizer",
-      "summary": "Interactive visualizer for common data structures and algorithms",
-      "tech": ["React", "JavaScript", "Tailwind CSS"],
+      "summary": "Interactive web platform for visualizing Data Structures and Algorithms through step-by-step execution and animations.",
+      "tech": ["React.js", "JavaScript", "Tailwind CSS"],
       "highlights": [
-        "Step-by-step animation of sorting, searching and graph algorithms",
-        "Clean, intuitive UI with speed controls"
+        "Developed an interactive web platform for visualizing Data Structures and Algorithms through step-by-step execution and animations.",
+        "Implemented dynamic visual states to demonstrate algorithm operations, comparisons, swaps, and execution flow.",
+        "Built reusable React.js components for visualization controls, algorithm states, and interactive learning features.",
+        "Designed a responsive interface with user-controlled execution to make algorithms easier to understand.",
+        "Ensured cross-browser compatibility and optimized rendering logic for smooth, lag-free animations."
       ],
-      "github": "https://github.com/your-github/dsa-visualizer",
+      "github": "",
       "live": ""
     },
     {
-      "name": "Pooja Connect",
-      "summary": "Three-role marketplace connecting devotees, pandits and vendors",
-      "tech": ["React", "Node.js", "Express", "MongoDB", "JWT", "Tailwind CSS"],
+      "name": "ChatCoder",
+      "summary": "Real-time one-to-one chat application built with the MERN stack and Socket.IO.",
+      "tech": ["React.js", "Node.js", "Express.js", "MongoDB", "Socket.IO", "JWT"],
       "highlights": [
-        "Three distinct role dashboards (devotee, pandit, vendor)",
-        "Booking, availability management and service listings",
-        "Secure auth with role-based access control"
+        "Developed a real-time chat application with one-to-one conversations using the MERN stack.",
+        "Integrated Socket.IO for real-time messaging, event-based communication, and instant message delivery.",
+        "Implemented JWT-based authentication and authorization to secure user access and application functionality.",
+        "Designed a responsive chat interface with online status, timestamps, and notifications.",
+        "Designed Mongoose schemas for efficient storage and quick retrieval of chat histories."
       ],
-      "github": "https://github.com/your-github/pooja-connect",
+      "github": "",
       "live": ""
     }
   ],
 
   "skills": {
-    "languages": ["JavaScript", "TypeScript (basic)", "HTML5", "CSS3"],
-    "frontend": ["React", "Next.js", "Tailwind CSS", "Redux Toolkit"],
-    "backend": ["Node.js", "Express.js"],
-    "databases": ["MongoDB", "Mongoose"],
-    "tools": ["Git", "GitHub", "Postman", "VS Code", "npm", "REST APIs"],
-    "other": ["Socket.IO", "JWT", "OAuth2"]
+    "languages": ["JavaScript", "Java", "HTML5", "CSS3"],
+    "frontend": ["React.js", "Next.js", "React Router", "Tailwind CSS", "Bootstrap", "Responsive Web Design"],
+    "backend": ["Node.js", "Express.js", "REST APIs", "JWT Authentication", "Authorization", "bcrypt"],
+    "databases": ["MongoDB", "Mongoose", "SQL"],
+    "tools": ["Git", "GitHub", "Postman", "Cloudinary", "Vercel", "Netlify", "Render"],
+    "csFundamentals": ["Data Structures & Algorithms", "Object-Oriented Programming", "DBMS", "SDLC"],
+    "other": ["Socket.IO"]
   },
 
-  "targetRoles": ["MERN Stack Developer", "Full Stack Developer", "React Developer", "Node.js Developer", "Frontend Developer", "Backend Developer"],
-  "targetLocations": ["Noida", "Gurgaon", "Delhi", "Ghaziabad", "Faridabad", "Remote"],
+  "certifications": [
+    "Oracle DevOps Certification",
+    "Java, Data Structures & Algorithms, and Web Development Certification – RICR"
+  ],
+
+  "targetRoles": [
+    "MERN Stack Developer",
+    "Full Stack Developer",
+    "React Developer",
+    "Frontend Developer",
+    "Node.js Developer",
+    "Backend Developer",
+    "JavaScript Developer",
+    "Software Developer",
+    "Web Developer",
+    "Junior Software Engineer"
+  ],
+  "targetLocations": ["Noida", "Gurgaon", "Gurugram", "Delhi", "New Delhi", "Ghaziabad", "Faridabad", "NCR", "Bhopal", "Remote"],
   "experienceYears": 1,
   "noticePeriod": "Immediately available",
   "expectedSalary": "Open to discussion based on role and company",
